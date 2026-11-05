@@ -131,6 +131,10 @@ function Contact() {
         email: formData.email,
         subject: formData.subject,
         message: formData.message,
+        from_name: formData.name,
+        from_email: formData.email,
+        reply_to: formData.email,
+        to_name: 'Dhanush',
       };
 
       await emailjs.send(serviceID, templateID, emailParams, publicKey);
