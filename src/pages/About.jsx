@@ -159,7 +159,7 @@ function About() {
             clickable
             externalUrl="https://drive.google.com/drive/folders/1GaFKqWQz_m09Pg_EKnDxhmE9CsP-rbSi?usp=sharing"
           />
-          <StatItem icon={<FaBolt />} value="8.42" label="Current CGPA" delay={0} clickable path="/education" />
+          <StatItem icon={<FaBolt />} value="8.44" label="Current CGPA" delay={0} clickable path="/education" />
         </div>
 
         <AnimatePresence>

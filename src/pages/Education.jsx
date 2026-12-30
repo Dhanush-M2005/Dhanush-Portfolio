@@ -103,7 +103,7 @@ function Education() {
       institution: 'Sri Sairam Engineering College',
       degree: 'B.Tech - Computer Science & Business Systems',
       year: '2023 - 2027',
-      score: 'CGPA: 8.42',
+      score: 'CGPA: 8.44',
       details: [
         { sem: 'Sem 1', gpa: '8.106' },
         { sem: 'Sem 2', gpa: '8.093' },
@@ -111,6 +111,7 @@ function Education() {
         { sem: 'Sem 4', gpa: '8.426' },
         { sem: 'Sem 5', gpa: '9.083' },
         { sem: 'Sem 6', gpa: '8.245' },
+        { sem: 'Sem 7', gpa: '8.595' },
       ],
     },
     {

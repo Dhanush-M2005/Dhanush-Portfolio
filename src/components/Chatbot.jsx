@@ -36,8 +36,8 @@ const Chatbot = () => {
         {
             category: "Education & Credentials",
             items: [
-                { id: 'edu_overview', question: "Education Overview", answer: "🎓 B.Tech in Computer Science and Business Systems (2023 - 2027) at Sri Sairam Engineering College, Chennai.\n📈 Current CGPA: 8.42\n🏫 Higher Secondary (XII) at John Dewey Matriculation Hr. Sec. School (2022 - 2023) with 80.50%." },
-                { id: 'edu_gpa', question: "Semester GPA Breakdown", answer: "📚 Semester-wise GPA Breakdown:\n• Sem 1: 8.106 GPA\n• Sem 2: 8.093 GPA\n• Sem 3: 8.510 GPA\n• Sem 4: 8.426 GPA\n• Sem 5: 9.083 GPA\n• Sem 6: 8.245 GPA\n📈 Current CGPA: 8.42" },
+                { id: 'edu_overview', question: "Education Overview", answer: "🎓 B.Tech in Computer Science and Business Systems (2023 - 2027) at Sri Sairam Engineering College, Chennai.\n📈 Current CGPA: 8.44\n🏫 Higher Secondary (XII) at John Dewey Matriculation Hr. Sec. School (2022 - 2023) with 80.50%." },
+                { id: 'edu_gpa', question: "Semester GPA Breakdown", answer: "📚 Semester-wise GPA Breakdown:\n• Sem 1: 8.106 GPA\n• Sem 2: 8.093 GPA\n• Sem 3: 8.510 GPA\n• Sem 4: 8.426 GPA\n• Sem 5: 9.083 GPA\n• Sem 6: 8.245 GPA\n• Sem 7: 8.595 GPA\n📈 Current CGPA: 8.44" },
                 { id: 'certs', question: "Certifications", answer: "🏆 Certifications & Verification:\n• Dhanush's official certifications are available on Google Drive.\n🔗 Drive Folder: https://drive.google.com/drive/folders/1GaFKqWQz_m09Pg_EKnDxhmE9CsP-rbSi?usp=sharing" }
             ]
         },

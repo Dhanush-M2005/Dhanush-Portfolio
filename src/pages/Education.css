@@ -289,6 +289,11 @@
   transform: translateX(5px);
 }
 
+/* Center a lone trailing semester pill (e.g., Sem 7) in the 3-column grid */
+.gpa-pill:last-child:nth-child(3n + 1) {
+  grid-column: 2;
+}
+
 .sem-label {
   color: var(--text-muted);
 }
@@ -466,6 +471,16 @@
     /* Force 2 cols to fit */
   }
 
+  .gpa-pill:last-child:nth-child(3n + 1) {
+    grid-column: auto;
+  }
+
+  .gpa-pill:last-child:nth-child(2n + 1) {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc((100% - 0.8rem) / 2);
+  }
+
   .timeline-content {
     padding: 1.5rem;
     /* Reduce padding to save space */
@@ -542,6 +557,16 @@
     grid-template-columns: repeat(2, 1fr);
     /* 2 cols looks okay on larger mobile/tablet */
   }
+
+  .gpa-pill:last-child:nth-child(3n + 1) {
+    grid-column: auto;
+  }
+
+  .gpa-pill:last-child:nth-child(2n + 1) {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc((100% - 0.8rem) / 2);
+  }
 }
 
 /* Small Mobile Adjustment */
@@ -553,6 +578,12 @@
   .gpa-grid {
     grid-template-columns: 1fr;
     /* 1 col for very small screens */
+  }
+
+  .gpa-pill:last-child:nth-child(2n + 1) {
+    grid-column: auto;
+    justify-self: stretch;
+    width: 100%;
   }
 
   .timeline-item.left .timeline-content,
